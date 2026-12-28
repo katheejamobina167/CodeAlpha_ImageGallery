@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>My Image Gallery</h1>
+        <p>Explore the beauty of photography</p>
+    </header>
+
+    <main>
+        <div class="filter-buttons">
+
+            <button class="filter-btn active" data-filter="all">All</button>
+
+            <button class="filter-btn" data-filter="landscape">Landscape</button>
+
+            <button class="filter-btn" data-filter="beach">Beach</button>
+
+            <button class="filter-btn" data-filter="forest">Forest</button>
+
+            <button class="filter-btn" data-filter="sunset">Sunset</button>
+
+            <button class="filter-btn" data-filter="night">Night</button>
+
+        </div>
+        <section class="gallery" id="gallery">
+
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=600"
+                alt="Beautiful mountain landscape" data-category="landscape">
+
+            <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=600" alt="Sunrise landscape"
+                data-category="sunset">
+
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600" alt="Beautiful beach"
+                data-category="beach">
+
+            <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=600" alt="Mountain lake"
+                data-category="landscape">
+
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=600" alt="Green forest"
+                data-category="forest">
+
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=600" alt="Mountain under stars"
+                data-category="night">
+
+        </section>
+    </main>
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+
+        <button class="close" id="close">&times;</button>
+
+        <button class="prev" id="prev">&#10094;</button>
+
+        <img src="" alt="Preview image" id="lightbox-img">
+
+        <div class="image-counter" id="image-counter">1 / 6</div>
+
+        <button class="next" id="next">&#10095;</button>
+
+    </div>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
